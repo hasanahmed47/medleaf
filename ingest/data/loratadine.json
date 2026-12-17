@@ -1,0 +1,26 @@
+{
+  "medicine": "loratadine",
+  "brand_names": [
+    "Loratadine"
+  ],
+  "manufacturer": [
+    "A-S Medication Solutions"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "36b7c348-604f-474e-a64d-c5e45e38ccdd",
+  "effective_date": "20261209",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36b7c348-604f-474e-a64d-c5e45e38ccdd",
+  "sections": {
+    "purpose": "Purpose Antihistamine",
+    "indications_and_usage": "Uses Temporarily relieves these symptoms due to hay fever or other respiratory allergies: runny nose sneezing itchy, watery eyes itching of the nose or throat",
+    "dosage_and_administration": "Directions adults and children 6 years of age and over 1 tablet daily; not more than 1 tablet in 24 hours children under 6 years of age ask a doctor consumers with liver or kidney disease ask a doctor",
+    "warnings": "Warnings Do not use if you ever have had an allergic reaction to this product or any of its ingredients.",
+    "warnings_and_cautions": "Drug Facts",
+    "ask_doctor": "Ask a doctor before use if you have liver or kidney disease. Your doctor should determine if you need a different dose.",
+    "when_using": "When using this product do not take more than directed. Taking more than directed may cause drowsiness.",
+    "stop_use": "Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away.",
+    "pregnancy_or_breast_feeding": "If pregnanct or breast-feeding , ask a health professional before use."
+  }
+}

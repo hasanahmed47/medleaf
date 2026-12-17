@@ -1,0 +1,27 @@
+{
+  "medicine": "loperamide hydrochloride",
+  "brand_names": [
+    "anti-diarrheal"
+  ],
+  "manufacturer": [
+    "Amazon.com Services LLC"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "04a35525-ae8e-b41e-e063-6294a90ab10e",
+  "effective_date": "20261208",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a35525-ae8e-b41e-e063-6294a90ab10e",
+  "sections": {
+    "purpose": "Purpose Anti-diarrheal",
+    "indications_and_usage": "Use controls symptoms of diarrhea, including Travelers' Diarrhea",
+    "dosage_and_administration": "Directions drink plenty of clear fluids to help prevent dehydration caused by diarrhea. not for use in children under 12 years of age adults and children 12 years and over: 2 softgels after the first loose stool; 1 softgel after each subsequent loose stool; but no more than 4 softgels in 24 hours",
+    "warnings": "Warnings Allergy alert: Do not use if you have ever had a rash or other allergic reaction to loperamide HCl Heart alert: Taking more than directed can cause serious heart problems or death",
+    "do_not_use": "Do not use if you have bloody or black stool in children under 12 years of age",
+    "ask_doctor": "Ask a doctor before use if you have fever mucus in the stool a history of liver disease a history of abnormal heart rhythm",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs.",
+    "when_using": "When using this product tiredness, drowsiness, or dizziness may occur. Be careful when driving or operating machinery.",
+    "stop_use": "Stop use and ask a doctor if symptoms get worse diarrhea lasts for more than 2 days you get abdominal swelling or bulging. These may be signs of a serious condition.",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use."
+  }
+}

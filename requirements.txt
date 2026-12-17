@@ -1,0 +1,4 @@
+fastembed
+pg8000
+fastapi
+uvicorn

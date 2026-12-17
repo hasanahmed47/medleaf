@@ -1,0 +1,76 @@
+import json
+import logging
+import re
+
+from .aliases import find_medicines
+from .llm_client import ask_llm
+
+logger = logging.getLogger("medleaf")
+
+WORD = re.compile(r"[a-z0-9]+")
+JSON_BLOCK = re.compile(r"\{.*\}", re.DOTALL)
+
+URDU_WORDS = {
+    "kya", "kyun", "kyon", "kaise", "kab", "kitni", "kitna", "kitne", "kis",
+    "kaun", "kaunsi", "kaunsa", "hai", "hain", "hota", "hoti", "hote", "nahi",
+    "nahin", "mein", "ko", "ke", "ki", "ka", "se", "yeh", "woh", "lena", "leni",
+    "lene", "lun", "sakta", "sakti", "sakte", "chahiye", "karna", "karein",
+    "aur", "bhi", "agar", "dawai", "dawa", "goli", "doodh", "dard", "bukhar",
+    "neend", "dast", "khansi", "bacha", "bachon", "hamal",
+}
+
+ANALYZER_PROMPT = """You prepare user questions for a medicine-label search system.
+The question may be in English, Roman Urdu (Urdu written in English letters) or a mix.
+Reply with ONLY a JSON object and no other text, with exactly these keys:
+"english_question": the question translated into clear English. Keep medicine and brand names unchanged.
+"medicine": the single medicine or brand name the user asks about, or null if the question names no specific medicine. Drug classes such as painkiller, antibiotic or cough syrup are not medicine names, use null for them."""
+
+CACHE={}
+
+def looks_like_roman_urdu(question):
+    return bool(set(WORD.findall(question.lower())) & URDU_WORDS)
+
+
+def needs_analysis(question, medicines):
+    return not medicines or looks_like_roman_urdu(question)
+
+
+def analyze(question):
+    if question in CACHE:
+        return CACHE[question]
+
+    try:
+        raw = ask_llm(ANALYZER_PROMPT, question)
+        data = json.loads(JSON_BLOCK.search(raw).group(0))
+    except (RuntimeError, AttributeError, ValueError) as error:
+        logger.warning("Query analysis failed (%s). Using the original question.", error)
+        return None
+
+    english = str(data.get("english_question") or "").strip() or question
+    medicine = data.get("medicine")
+    medicine = str(medicine).strip() if medicine else None
+    if medicine and medicine.lower() in ("null", "none"):
+        medicine = None
+
+    CACHE[question] = (english, medicine)
+    return CACHE[question]
+
+
+def understand(question):
+    medicines = find_medicines(question)
+    if not needs_analysis(question, medicines):
+        return question, medicines, None
+
+    result = analyze(question)
+    if result is None:
+        return question, medicines, None
+
+    english, named = result
+    if named:
+        found = find_medicines(named)
+        if found:
+            return english, found, None
+        if not medicines:
+            return english, [], named
+
+    return english, medicines or find_medicines(english), None
