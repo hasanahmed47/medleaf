@@ -1,8 +1,10 @@
+import logging
 import time
 
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
+from .reference import verify_sources
 from .config import DISCLAIMER, MIN_SCORE, TOP_K
 from .llm_client import ask_llm
 from .prompts import NOT_FOUND_MARKER, SYSTEM_PROMPT, build_user_message
@@ -10,6 +12,8 @@ from .query_analyzer import looks_like_roman_urdu, understand_full
 from .retrieval import retrieve, retrieve_for_symptom
 from .safety import emergency_message, is_emergency
 from .symptoms import SYMPTOM_LIMIT, SYMPTOM_MIN_SCORE, SYMPTOM_PROMPT
+
+logger = logging.getLogger("medleaf")
 
 REFUSAL = "I could not find this in the FDA label text I have, so I can't answer it."
 SYMPTOM_REFUSAL = (
@@ -80,6 +84,18 @@ def emergency_response(question, started):
     return respond(message, [], True, started)
 
 
+def finish(answer, chunks, refusal, started):
+    if NOT_FOUND_MARKER in answer:
+        return respond(refusal, [], True, started)
+
+    used = verify_sources(answer, chunks)
+    if not used:
+        logger.warning("Answer had no verifiable citation, refusing: %s", answer[:120])
+        return respond(refusal, [], True, started)
+
+    return respond(answer, build_sources(used), False, started)
+
+
 def answer_symptom(question, english_question, started):
     chunks = retrieve_for_symptom(english_question, SYMPTOM_LIMIT)
     if not chunks or chunks[0]["score"] < SYMPTOM_MIN_SCORE:
@@ -87,15 +103,12 @@ def answer_symptom(question, english_question, started):
 
     user_message = build_user_message(question, chunks)
     answer = generate(SYMPTOM_PROMPT, user_message, question)
-    if NOT_FOUND_MARKER in answer:
-        return respond(SYMPTOM_REFUSAL, [], True, started)
-
-    return respond(answer, build_sources(chunks), False, started)
+    return finish(answer, chunks, SYMPTOM_REFUSAL, started)
 
 
 def answer_about_medicine(question, english_question, medicines, started):
     chunks = retrieve(english_question, TOP_K, medicines)
-    if not chunks or chunks[0]["score"] < MIN_SCORE:
+    if not chunks or max(chunk["score"] for chunk in chunks)< MIN_SCORE:
         return respond(REFUSAL, [], True, started)
 
     note = ""
@@ -107,10 +120,7 @@ def answer_about_medicine(question, english_question, medicines, started):
 
     user_message = build_user_message(question, chunks) + note
     answer = generate(SYSTEM_PROMPT, user_message, question)
-    if NOT_FOUND_MARKER in answer:
-        return respond(REFUSAL, [], True, started)
-
-    return respond(answer, build_sources(chunks), False, started)
+    return finish(answer, chunks, REFUSAL, started)
 
 
 @app.post("/ask")
