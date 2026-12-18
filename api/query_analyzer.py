@@ -1,6 +1,7 @@
 import json
 import logging
 import re
+from collections import namedtuple
 
 from .aliases import find_medicines
 from .llm_client import ask_llm
@@ -16,16 +17,23 @@ URDU_WORDS = {
     "nahin", "mein", "ko", "ke", "ki", "ka", "se", "yeh", "woh", "lena", "leni",
     "lene", "lun", "sakta", "sakti", "sakte", "chahiye", "karna", "karein",
     "aur", "bhi", "agar", "dawai", "dawa", "goli", "doodh", "dard", "bukhar",
-    "neend", "dast", "khansi", "bacha", "bachon", "hamal",
+    "neend", "dast", "khansi", "bacha", "bachon", "hamal", "ulti", "mujhe",
+    "mujye", "kia", "raha", "rahi", "bohat", "bahut", "karun", "krun",
 }
 
 ANALYZER_PROMPT = """You prepare user questions for a medicine-label search system.
 The question may be in English, Roman Urdu (Urdu written in English letters) or a mix.
 Reply with ONLY a JSON object and no other text, with exactly these keys:
 "english_question": the question translated into clear English. Keep medicine and brand names unchanged.
-"medicine": the single medicine or brand name the user asks about, or null if the question names no specific medicine. Drug classes such as painkiller, antibiotic or cough syrup are not medicine names, use null for them."""
+"medicine": the single medicine or brand name the user asks about, or null if the question names no specific medicine. Drug classes such as painkiller, antibiotic or cough syrup are not medicine names, use null for them.
+"intent": "symptom" if the user describes a symptom, illness or injury and asks what medicine to take or use. Otherwise "medicine"."""
 
-CACHE={}
+CACHE = {}
+
+Understanding = namedtuple(
+    "Understanding", ["english_question", "medicines", "unknown", "intent"]
+)
+
 
 def looks_like_roman_urdu(question):
     return bool(set(WORD.findall(question.lower())) & URDU_WORDS)
@@ -51,26 +59,35 @@ def analyze(question):
     medicine = str(medicine).strip() if medicine else None
     if medicine and medicine.lower() in ("null", "none"):
         medicine = None
+    intent = "symptom" if data.get("intent") == "symptom" else "medicine"
 
-    CACHE[question] = (english, medicine)
+    CACHE[question] = (english, medicine, intent)
     return CACHE[question]
 
 
-def understand(question):
+def understand_full(question):
     medicines = find_medicines(question)
     if not needs_analysis(question, medicines):
-        return question, medicines, None
+        return Understanding(question, medicines, None, "medicine")
 
     result = analyze(question)
     if result is None:
-        return question, medicines, None
+        return Understanding(question, medicines, None, "medicine")
 
-    english, named = result
+    english, named, intent = result
     if named:
         found = find_medicines(named)
         if found:
-            return english, found, None
+            return Understanding(english, found, None, "medicine")
         if not medicines:
-            return english, [], named
+            return Understanding(english, [], named, "medicine")
 
-    return english, medicines or find_medicines(english), None
+    medicines = medicines or find_medicines(english)
+    if medicines:
+        intent = "medicine"
+    return Understanding(english, medicines, None, intent)
+
+
+def understand(question):
+    result = understand_full(question)
+    return result.english_question, result.medicines, result.unknown

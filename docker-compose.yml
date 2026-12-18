@@ -1,6 +1,7 @@
 services:
   db:
     image: pgvector/pgvector:pg16
+    restart: unless-stopped
     container_name: medleaf-db
     environment:
       POSTGRES_USER: medleaf
@@ -25,6 +26,7 @@ services:
 
   api:
     build: .
+    restart: unless-stopped
     command: uvicorn api.main:app --host 0.0.0.0 --port 8000
     ports:
       - "8000:8000"

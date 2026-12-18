@@ -6,16 +6,26 @@ from pydantic import BaseModel
 from .config import DISCLAIMER, MIN_SCORE, TOP_K
 from .llm_client import ask_llm
 from .prompts import NOT_FOUND_MARKER, SYSTEM_PROMPT, build_user_message
-from .query_analyzer import understand
-from .retrieval import retrieve
+from .query_analyzer import looks_like_roman_urdu, understand_full
+from .retrieval import retrieve, retrieve_for_symptom
+from .safety import emergency_message, is_emergency
+from .symptoms import SYMPTOM_LIMIT, SYMPTOM_MIN_SCORE, SYMPTOM_PROMPT
 
 REFUSAL = "I could not find this in the FDA label text I have, so I can't answer it."
+SYMPTOM_REFUSAL = (
+    "I could not find a medicine label that clearly covers this. "
+    "Please ask a doctor or pharmacist."
+)
 
-LANGUAGE_RULE = (
-    "\nAnswer in the same language as the user's question. If the question is in "
-    "Roman Urdu (Urdu written in English letters), answer in simple Roman Urdu. "
+ENGLISH_RULE = (
+    "\nAnswer in English. Keep the [medicine - section] citations as they are. "
+    "If the excerpts do not contain the answer, reply exactly NOT_IN_LABEL."
+)
+
+ROMAN_URDU_RULE = (
+    "\nAnswer in simple Roman Urdu (Urdu written in English letters). "
     "Keep medicine names, section names and the [medicine - section] citations in English. "
-    "If the excerpts do not contain the answer, still reply exactly NOT_IN_LABEL."
+    "If the excerpts do not contain the answer, reply exactly NOT_IN_LABEL."
 )
 
 app = FastAPI(title="MedLeaf")
@@ -53,17 +63,37 @@ def respond(answer, sources, refused, started):
     }
 
 
-@app.post("/ask")
-def ask(request: AskRequest):
-    started = time.perf_counter()
-    question = request.question.strip()
-    if not question:
-        raise HTTPException(status_code=400, detail="Question is empty")
+def generate(system_prompt, user_message, question):
+    if looks_like_roman_urdu(question):
+        rule = ROMAN_URDU_RULE
+    else:
+        rule = ENGLISH_RULE
 
-    english_question, medicines, unknown = understand(question)
-    if unknown:
-        return respond(unknown_medicine_message(unknown), [], True, started)
+    try:
+        return ask_llm(system_prompt + rule, user_message)
+    except RuntimeError as error:
+        raise HTTPException(status_code=502, detail=str(error))
 
+
+def emergency_response(question, started):
+    message = emergency_message(looks_like_roman_urdu(question))
+    return respond(message, [], True, started)
+
+
+def answer_symptom(question, english_question, started):
+    chunks = retrieve_for_symptom(english_question, SYMPTOM_LIMIT)
+    if not chunks or chunks[0]["score"] < SYMPTOM_MIN_SCORE:
+        return respond(SYMPTOM_REFUSAL, [], True, started)
+
+    user_message = build_user_message(question, chunks)
+    answer = generate(SYMPTOM_PROMPT, user_message, question)
+    if NOT_FOUND_MARKER in answer:
+        return respond(SYMPTOM_REFUSAL, [], True, started)
+
+    return respond(answer, build_sources(chunks), False, started)
+
+
+def answer_about_medicine(question, english_question, medicines, started):
     chunks = retrieve(english_question, TOP_K, medicines)
     if not chunks or chunks[0]["score"] < MIN_SCORE:
         return respond(REFUSAL, [], True, started)
@@ -75,15 +105,34 @@ def ask(request: AskRequest):
             "Brand names refer to the same medicine.)"
         )
 
-    try:
-        answer = ask_llm(
-            SYSTEM_PROMPT + LANGUAGE_RULE,
-            build_user_message(question, chunks) + note,
-        )
-    except RuntimeError as error:
-        raise HTTPException(status_code=502, detail=str(error))
-
+    user_message = build_user_message(question, chunks) + note
+    answer = generate(SYSTEM_PROMPT, user_message, question)
     if NOT_FOUND_MARKER in answer:
         return respond(REFUSAL, [], True, started)
 
     return respond(answer, build_sources(chunks), False, started)
+
+
+@app.post("/ask")
+def ask(request: AskRequest):
+    started = time.perf_counter()
+    question = request.question.strip()
+    if not question:
+        raise HTTPException(status_code=400, detail="Question is empty")
+
+    if is_emergency(question):
+        return emergency_response(question, started)
+
+    understood = understand_full(question)
+    if understood.unknown:
+        return respond(unknown_medicine_message(understood.unknown), [], True, started)
+
+    if is_emergency(understood.english_question):
+        return emergency_response(question, started)
+
+    if understood.intent == "symptom" and not understood.medicines:
+        return answer_symptom(question, understood.english_question, started)
+
+    return answer_about_medicine(
+        question, understood.english_question, understood.medicines, started
+    )
