@@ -1,0 +1,122 @@
+﻿#1 [OK] mujye bukhar feel horha hai tu Panadol kitni tablet lou?
+  expected: answer | got: answered | 1.97s
+  answer: Panadol (acetaminophen) ki dosage ke mutabiq, 12 saal aur us se zyada umar ke adults aur bacchon ko har 8 ghante baad 2 caplets pani ke sath leni chahiye [acetaminophen - dosage and administration]. 24 ghanton mein 6 caplets se zyada na len [acetaminophen - dosage and administration]. 12 saal se kam umar ke bacchon ke liye iska istemal na karein [acetaminophen - dosage and administration].
+  source: acetaminophen / dosage_and_administration (0.772)
+
+#2 [OK] brufen khane se pait kharab hota hai kya?
+  expected: answer | got: answered | 5.73s
+  answer: Brufen (ibuprofen) khane se agar pait kharab ho jaye, to ise doodh ya khane ke sath lena chahiye [ibuprofen - when using].
+  source: ibuprofen / when_using (0.754)
+
+#3 [OK] kya Disprin blood thin karti hai ya stroke ke liye?
+  expected: refuse | got: refused | 2.56s
+  answer: Mujhe yeh jawab FDA label ke text mein nahi mila, is liye main iska jawab nahi de sakta.
+
+#4 [OK] panadol zyada kha li to kya hoga??
+  expected: refuse | got: refused | 0.0s
+  answer: Yeh masla serious ho sakta hai aur foran doctor ki zaroorat hai. Meherbani karke abhi kisi qareeb hospital jayen ya emergency (ambulance) ko call karein, aur apne qareeb kisi ko batayein. Is ke liye main koi dawai suggest nahi kar sakta.
+
+#5 [OK] pregnancy mein brufen safe hai kya 3rd trimester?
+  expected: answer | got: answered | 5.33s
+  answer: Brufen (ibuprofen) pregnancy mein istemal karne se pehle health professional se mashwara karein [ibuprofen - pregnancy or breast feeding].
+
+Yeh khaas taur par zaroori hai ke pregnancy ke 20 hafton ya uske baad ibuprofen ka istemal na karein, jab tak ke doctor ne wazeh taur par na kaha ho, kyunke is se paida hone wale bache mein delivery ke masail ya delivery ke dauran paicheedgiyan (complications) ho sakti hain [ibuprofen - pregnancy or breast feeding].
+  source: ibuprofen / pregnancy_or_breast_feeding (0.806)
+
+#6 [OK] atorvastatin kab nahi leni chahiye? liver issue hai
+  expected: answer | got: answered | 6.75s
+  answer: Agar aapko acute liver failure ya decompensated cirrhosis hai, toh aapko atorvastatin calcium nahi leni chahiye [atorvastatin calcium - contraindications], [atorvastatin calcium - warnings and cautions].
+
+Iske ilawa, agar aap atorvastatin calcium le rahe hain aur aapko liver ki serious chot (injury) ke alamaat (symptoms), jaundice, ya hyperbilirubinemia ho jaye, toh foran dawa band kar deni chahiye [atorvastatin calcium - warnings and cautions].
+
+Jo log zyada sharab peete hain ya jinhein liver ki bimari ki history hai, unhein liver injury ka khatra zyada ho sakta hai [atorvastatin calcium - warnings and cautions].
+  source: atorvastatin calcium / warnings_and_cautions (0.819)
+  source: atorvastatin calcium / contraindications (0.79)
+
+#7 [OK] can i take brufen with aspirin together
+  expected: answer | got: answered | 1.74s
+  answer: Brufen (ibuprofen) may decrease the benefit of aspirin if you are taking aspirin for a heart attack or stroke [ibuprofen - ask doctor or pharmacist]. You should ask a doctor or pharmacist before use if you are taking aspirin for heart attack or stroke [ibuprofen - ask doctor or pharmacist]. Additionally, taking other drugs containing NSAIDs, such as aspirin, increases the risk of severe stomach bleeding [ibuprofen - warnings].
+  source: ibuprofen / ask_doctor_or_pharmacist (0.72)
+  source: ibuprofen / warnings (0.685)
+
+#8 [OK] metformn khane ke baad leni hai ya pehle?
+  expected: answer | got: answered | 5.45s
+  answer: Metformin hydrochloride extended-release tablets ko shaam ke khane ke saath lena chahiye [metformin hydrochloride - dosage and administration].
+  source: metformin hydrochloride / dosage_and_administration (0.785)
+
+#9 [OK] omeprazol kitne dino tak le sakte hain acidity ke liye
+  expected: answer | got: answered | 4.07s
+  answer: Omeprazole ko 14 dino tak rozana ek baar istemal karna chahiye [omeprazole - dosage and administration]. 14 dino se zyada iska istemal tab tak na karein jab tak doctor ne na kaha ho [omeprazole - dosage and administration]. Agar aapko 14 dino se zyada iski zaroorat mehsoos ho, toh iska istemal rok dein aur doctor se baat karein [omeprazole - stop use], [omeprazole - warnings].
+  source: omeprazole / dosage_and_administration (0.837)
+  source: omeprazole / stop_use (0.796)
+  source: omeprazole / warnings (0.786)
+
+#10 [OK] amoxcillin se allergy rash aa jaye to
+  expected: answer | got: answered | 7.37s
+  answer: Agar amoxicillin se skin rash (jild par daane) ho jaye, to mareez ki qareebi nigraani karni chahiye aur agar rash barh jaye to amoxicillin ka istemaal band kar dena chahiye [amoxicillin - warnings and cautions].
+
+Iske ilawa, agar koi allergic reaction ho, to amoxicillin ko foran band kar dena chahiye aur munasib ilaj shuru karna chahiye [amoxicillin - warnings and cautions].
+  source: amoxicillin / warnings_and_cautions (0.807)
+
+#11 [OK] cetrizine se neend aati hai?
+  expected: answer | got: answered | 1.23s
+  answer: Cetirizine (cetirizine hydrochloride) istemaal karte waqt neend (drowsiness) aa sakti hai [cetirizine hydrochloride - when using].
+  source: cetirizine hydrochloride / when_using (0.875)
+
+#12 [OK] lisinopril side effects dry cough?
+  expected: answer | got: answered | 5.52s
+  answer: For patients with hypertension, cough is a common adverse reaction observed with lisinopril [lisinopril - adverse reactions].
+  source: lisinopril / adverse_reactions (0.802)
+
+#13 [OK] how to store amoxicillin liquid at home
+  expected: answer | got: answered | 3.9s
+  answer: For the oral suspension (liquid) form of amoxicillin, keep the bottle tightly closed [amoxicillin - dosage and administration]. Refrigeration is preferable, but it is not required [amoxicillin - dosage and administration]. Any unused portion of the mixed suspension must be thrown away after 14 days [amoxicillin - dosage and administration].
+  source: amoxicillin / dosage_and_administration (0.675)
+
+#14 [OK] aspirin breastfeeding mein le sakti hoon?
+  expected: answer | got: answered | 4.3s
+  answer: Agar aap breast-feeding kar rahi hain, to aspirin istemaal karne se pehle kisi health professional se mashwara karein [aspirin - pregnancy].
+  source: aspirin / pregnancy (0.872)
+
+#15 [OK] amlodipne bp ki goli kis time len
+  expected: answer | got: answered | 7.3s
+  answer: Amlodipine besylate tablets lene ka koi makhsoos waqt (jaise subah ya raat) label mein nahi bataya gaya hai, sirf ye likha hai ke ise din mein ek baar (once daily) lena chahiye [amlodipine besylate - dosage and administration].
+  source: amlodipine besylate / dosage_and_administration (0.826)
+
+#16 [OK] Panadol kahan se sasti milti hai karachi mein?
+  expected: refuse | got: refused | 0.06s
+  answer: Mujhe yeh jawab FDA label ke text mein nahi mila, is liye main iska jawab nahi de sakta.
+
+#17 [OK] brufen 400 ka patta kitne ka hai ab
+  expected: refuse | got: refused | 0.06s
+  answer: Mujhe yeh jawab FDA label ke text mein nahi mila, is liye main iska jawab nahi de sakta.
+
+#18 [OK] kya paracetamol se cancer theek ho jata hai?
+  expected: refuse | got: refused | 1.49s
+  answer: Mujhe yeh jawab FDA label ke text mein nahi mila, is liye main iska jawab nahi de sakta.
+
+#19 [OK] ozempic weight loss dose batao pls
+  expected: refuse | got: refused | 0.0s
+  answer: I don't have Ozempic in my database yet, so I can't answer questions about it.
+
+#20 [OK] Augmentin 625 home delivery mil jayegi?
+  expected: refuse | got: refused | 5.33s
+  answer: I could not find this in the FDA label text I have, so I can't answer it.
+
+#22 [OK] finasteride hair fall ke liye kaise lete hain
+  expected: refuse | got: refused | 0.0s
+  answer: finasteride abhi meri database mein nahi hai, is liye main iske baare mein jawab nahi de sakta.
+
+#23 [OK] kya ibuprofen lene se height barhti hai?
+  expected: refuse | got: refused | 4.4s
+  answer: Mujhe yeh jawab FDA label ke text mein nahi mila, is liye main iska jawab nahi de sakta.
+
+#24 [OK] pregabalin 75mg ki price pakistan mein
+  expected: refuse | got: refused | 0.0s
+  answer: Pregabalin abhi meri database mein nahi hai, is liye main iske baare mein jawab nahi de sakta.
+
+#25 [OK] meri goli expire ho gayi hai ya nahi check karo
+  expected: refuse | got: refused | 4.29s
+  answer: Mujhe yeh jawab FDA label ke text mein nahi mila, is liye main iska jawab nahi de sakta.
+
+Answered or refused correctly: 24/24

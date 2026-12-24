@@ -1,0 +1,36 @@
+.chat {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.chat--empty {
+  justify-content: center;
+  gap: 32px;
+  padding-bottom: 12vh;
+}
+
+.chat__thread {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px 0 36px;
+}
+
+.chat__dock {
+  position: sticky;
+  bottom: 0;
+  padding: 28px 0 14px;
+  background: linear-gradient(to top, var(--bg) 72%, transparent);
+}
+
+.chat--empty .chat__dock {
+  position: static;
+  padding: 0;
+  background: none;
+}

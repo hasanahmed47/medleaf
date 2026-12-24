@@ -4,13 +4,17 @@ EMERGENCY_PHRASES = [
     "third degree", "3rd degree", "severe burn", "vomiting blood", "vomit blood",
     "blood in vomit", "blood in stool", "bloody stool", "black stool",
     "coughing blood", "unconscious", "passed out", "fainted", "seizure",
-    "convulsion", "overdose", "poisoned", "suicid", "kill myself", "end my life",
-    "stroke", "heart attack", "severe bleeding", "swelling of face",
+    "convulsion", "overdose", "took too many", "took too much", "poisoned",
+    "suicid", "kill myself", "end my life",
+    "had a stroke", "having a stroke", "stroke symptoms", "stroke aa gaya",
+    "heart attack", "severe bleeding", "swelling of face",
     "swollen lips", "swollen tongue", "allergic reaction", "anaphylaxis",
     "seene mein dard", "seene me dard", "saans nahi", "sans nahi",
     "saans lene mein", "dum ghut", "behosh", "mirgi", "dil ka daura",
     "khoon ki ulti", "ulti mein khoon", "pakhane mein khoon", "kala pakhana",
     "khudkushi", "zehar", "chehre par soojan", "zubaan par soojan",
+    "zyada kha li", "zyada khali", "ziada kha li", "zyada kha liya", "zyada le li",
+    "سینے میں درد", "سانس نہیں", "خودکشی",
 ]
 
 EMERGENCY_ENGLISH = (

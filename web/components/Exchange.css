@@ -1,0 +1,17 @@
+.exchange {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  scroll-margin-top: 76px;
+}
+
+.exchange__question {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 10px 16px;
+  border-radius: 18px;
+  background: var(--surface-2);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

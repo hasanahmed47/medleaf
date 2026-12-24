@@ -2,6 +2,7 @@ import json
 import logging
 import re
 from collections import namedtuple
+from pathlib import Path
 
 from .aliases import find_medicines
 from .llm_client import ask_llm
@@ -10,6 +11,7 @@ logger = logging.getLogger("medleaf")
 
 WORD = re.compile(r"[a-z0-9]+")
 JSON_BLOCK = re.compile(r"\{.*\}", re.DOTALL)
+CACHE_FILE = Path(__file__).parent / "analysis_cache.json"
 
 URDU_WORDS = {
     "kya", "kyun", "kyon", "kaise", "kab", "kitni", "kitna", "kitne", "kis",
@@ -18,7 +20,7 @@ URDU_WORDS = {
     "lene", "lun", "sakta", "sakti", "sakte", "chahiye", "karna", "karein",
     "aur", "bhi", "agar", "dawai", "dawa", "goli", "doodh", "dard", "bukhar",
     "neend", "dast", "khansi", "bacha", "bachon", "hamal", "ulti", "mujhe",
-    "mujye", "kia", "raha", "rahi", "bohat", "bahut", "karun", "krun",
+    "mujye", "kia", "raha", "rahi", "bohat", "bahut", "karun", "krun","batao", "bataiye", "jayegi", "jayega", "milti", "milta", "milegi", "milega",
 }
 
 ANALYZER_PROMPT = """You prepare user questions for a medicine-label search system.
@@ -28,11 +30,29 @@ Reply with ONLY a JSON object and no other text, with exactly these keys:
 "medicine": the single medicine or brand name the user asks about, or null if the question names no specific medicine. Drug classes such as painkiller, antibiotic or cough syrup are not medicine names, use null for them.
 "intent": "symptom" if the user describes a symptom, illness or injury and asks what medicine to take or use. Otherwise "medicine"."""
 
-CACHE = {}
-
 Understanding = namedtuple(
     "Understanding", ["english_question", "medicines", "unknown", "intent"]
 )
+
+
+def load_cache():
+    try:
+        with open(CACHE_FILE, encoding="utf-8") as file:
+            saved = json.load(file)
+    except (OSError, ValueError):
+        return {}
+    return {question: tuple(values) for question, values in saved.items()}
+
+
+def save_cache():
+    try:
+        with open(CACHE_FILE, "w", encoding="utf-8") as file:
+            json.dump(CACHE, file, ensure_ascii=False, indent=1)
+    except OSError as error:
+        logger.warning("Could not save the analysis cache (%s)", error)
+
+
+CACHE = load_cache()
 
 
 def looks_like_roman_urdu(question):
@@ -62,6 +82,7 @@ def analyze(question):
     intent = "symptom" if data.get("intent") == "symptom" else "medicine"
 
     CACHE[question] = (english, medicine, intent)
+    save_cache()
     return CACHE[question]
 
 

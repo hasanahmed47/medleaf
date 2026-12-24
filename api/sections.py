@@ -3,8 +3,10 @@ MAX_SECTIONS = 3
 
 SECTION_RULES = [
     (
-        ["should not take", "who should not", "cannot take", "cant take", "must not",
-         "contraindicat", "not be used", "do not use"],
+        ["should not", "shouldnt", "who should not", "not take", "dont take",
+         "cannot take", "cant take", "cannot use", "cant use", "must not",
+         "not be taken", "not be used", "contraindicat", "do not use", "avoid",
+         "when not"],
         ["contraindications", "do_not_use"],
     ),
     (
@@ -12,8 +14,14 @@ SECTION_RULES = [
         ["adverse_reactions", "when_using"],
     ),
     (
+        ["allerg"],
+        ["contraindications", "warnings_and_cautions", "do_not_use"],
+    ),
+    (
         ["dose", "dosage", "how much", "how many", "how often", "how to take",
-         "how should i take", "directions"],
+         "how should i take", "directions", "when to take", "what time",
+         "with food", "with meals", "after meals", "before meals", "how long",
+         "how many days"],
         ["dosage_and_administration"],
     ),
     (
@@ -26,7 +34,7 @@ SECTION_RULES = [
     ),
     (
         ["interact", "together with", "with other medicine", "take with", "combine",
-         "alcohol"],
+         "alcohol", "together"],
         ["drug_interactions", "ask_doctor_or_pharmacist"],
     ),
     (

@@ -1,0 +1,16 @@
+.disclaimer {
+  max-width: 62ch;
+  margin: 10px auto 0;
+  font-size: 0.72rem;
+  line-height: 1.55;
+  text-align: center;
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+@media (max-width: 520px) {
+  .disclaimer {
+    font-size: 0.66rem;
+    line-height: 1.4;
+  }
+}

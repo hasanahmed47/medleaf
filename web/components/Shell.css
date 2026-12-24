@@ -1,0 +1,27 @@
+.shell {
+  display: flex;
+  flex: 1;
+  min-height: 100dvh;
+}
+
+.shell__main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.shell__backdrop {
+  display: none;
+}
+
+@media (max-width: 899px) {
+  .shell__backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: block;
+    border: 0;
+    background: rgba(0, 0, 0, 0.55);
+  }
+}

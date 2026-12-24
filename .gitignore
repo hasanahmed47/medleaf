@@ -1,2 +1,7 @@
 .env
 __pycache__/eval_output.txt
+api/analysis_cache.json
+
+
+node_modules/
+.next/

@@ -1,0 +1,17 @@
+.answer__text {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+
+.answer__cite {
+  position: relative;
+  top: -0.55em;
+  margin-left: 2px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 0;
+  vertical-align: baseline;
+  color: var(--amber);
+}
