@@ -1,0 +1,9 @@
+.git
+.env
+node_modules
+web
+.next
+evaluation
+ingest/data
+chunking/output
+**/__pycache__

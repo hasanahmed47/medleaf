@@ -1,4 +1,5 @@
-fastembed
-pg8000
-fastapi
-uvicorn
+fastapi==0.168.1
+uvicorn==0.58.0
+fastembed==0.10.0
+pg8000==1.31.8
+pydantic==2.14.4

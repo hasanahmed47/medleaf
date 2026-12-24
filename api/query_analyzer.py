@@ -1,7 +1,9 @@
 import json
 import logging
+import os
 import re
-from collections import namedtuple
+import threading
+from collections import OrderedDict, namedtuple
 from pathlib import Path
 
 from .aliases import find_medicines
@@ -12,6 +14,9 @@ logger = logging.getLogger("medleaf")
 WORD = re.compile(r"[a-z0-9]+")
 JSON_BLOCK = re.compile(r"\{.*\}", re.DOTALL)
 CACHE_FILE = Path(__file__).parent / "analysis_cache.json"
+MAX_CACHE = 500
+PERSIST = os.environ.get("ANALYSIS_CACHE_PERSIST") == "1"
+CACHE_LOCK = threading.Lock()
 
 URDU_WORDS = {
     "kya", "kyun", "kyon", "kaise", "kab", "kitni", "kitna", "kitne", "kis",
@@ -36,15 +41,22 @@ Understanding = namedtuple(
 
 
 def load_cache():
+    cache = OrderedDict()
+    if not PERSIST:
+        return cache
     try:
         with open(CACHE_FILE, encoding="utf-8") as file:
             saved = json.load(file)
     except (OSError, ValueError):
-        return {}
-    return {question: tuple(values) for question, values in saved.items()}
+        return cache
+    for question, values in list(saved.items())[-MAX_CACHE:]:
+        cache[question] = tuple(values)
+    return cache
 
 
 def save_cache():
+    if not PERSIST:
+        return
     try:
         with open(CACHE_FILE, "w", encoding="utf-8") as file:
             json.dump(CACHE, file, ensure_ascii=False, indent=1)
@@ -53,6 +65,23 @@ def save_cache():
 
 
 CACHE = load_cache()
+
+
+def cache_get(question):
+    with CACHE_LOCK:
+        if question in CACHE:
+            CACHE.move_to_end(question)
+            return CACHE[question]
+    return None
+
+
+def cache_put(question, value):
+    with CACHE_LOCK:
+        CACHE[question] = value
+        CACHE.move_to_end(question)
+        while len(CACHE) > MAX_CACHE:
+            CACHE.popitem(last=False)
+        save_cache()
 
 
 def looks_like_roman_urdu(question):
@@ -64,8 +93,9 @@ def needs_analysis(question, medicines):
 
 
 def analyze(question):
-    if question in CACHE:
-        return CACHE[question]
+    cached = cache_get(question)
+    if cached is not None:
+        return cached
 
     try:
         raw = ask_llm(ANALYZER_PROMPT, question)
@@ -81,9 +111,9 @@ def analyze(question):
         medicine = None
     intent = "symptom" if data.get("intent") == "symptom" else "medicine"
 
-    CACHE[question] = (english, medicine, intent)
-    save_cache()
-    return CACHE[question]
+    result = (english, medicine, intent)
+    cache_put(question, result)
+    return result
 
 
 def understand_full(question):

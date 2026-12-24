@@ -1,10 +1,11 @@
 import logging
 import time
 from contextlib import asynccontextmanager, contextmanager
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException
 from pydantic import BaseModel
 from embedder import embed_query
 from .config import DISCLAIMER, MIN_SCORE, TOP_K
+from .guard import guard
 from .llm_client import ask_llm
 from .prompts import NOT_FOUND_MARKER, SYSTEM_PROMPT, build_user_message
 from .query_analyzer import looks_like_roman_urdu, understand_full
@@ -29,7 +30,7 @@ SYMPTOM_REFUSAL = (
 )
 SYMPTOM_REFUSAL_ROMAN_URDU = (
     "Mujhe is takleef ke liye koi dawai ki leaflet nahi mili jo isay saaf taur par cover kare. "
-    "Meherbani karke doctor ya pharmacist se poochhein."
+    "kindly doctor ya pharmacist se poochhein."
 )
 
 ENGLISH_RULE = (
@@ -135,7 +136,11 @@ def generate(system_prompt, user_message, question):
     try:
         return ask_llm(system_prompt + rule, user_message)
     except RuntimeError as error:
-        raise HTTPException(status_code=502, detail=str(error))
+        logger.error("LLM call failed: %s", error)
+        raise HTTPException(
+            status_code=502,
+            detail="The answer service is busy right now. Please try again in a moment.",
+        )
 
 
 def emergency_response(question, started, timings):
@@ -187,7 +192,12 @@ def answer_about_medicine(question, english_question, medicines, started, timing
     return finish(answer, chunks, refusal, started, timings)
 
 
-@app.post("/ask")
+@app.get("/health")
+def health():
+    return {"status": "ok"}
+
+
+@app.post("/ask", dependencies=[Depends(guard)])
 def ask(request: AskRequest):
     started = time.perf_counter()
     timings = {}
