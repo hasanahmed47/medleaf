@@ -2,7 +2,7 @@ import os
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
 
-LLM_TIMEOUT_SECONDS = 120
+LLM_TIMEOUT_SECONDS = 30
 TOP_K = 5
 MIN_SCORE = 0.65
 DISCLAIMER = "Educational use only, not medical advice. Based on US FDA labels; your local brand's strength and dose may differ, so check your pack or ask a doctor or pharmacist."
