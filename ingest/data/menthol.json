@@ -1,0 +1,26 @@
+{
+  "medicine": "menthol",
+  "brand_names": [
+    "GuruNanda Pain Relief"
+  ],
+  "manufacturer": [
+    "GURUNANDA, LLC"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "3f1d146e-0d18-7f2f-e063-6394a90ab816",
+  "effective_date": "20261216",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f1d146e-0d18-7f2f-e063-6394a90ab816",
+  "sections": {
+    "purpose": "Purpose Topical Analgesic",
+    "indications_and_usage": "Use temporariliy relieves minor aches and pains of muscles and joints",
+    "dosage_and_administration": "Directions Adults and children 12 years of age and older: Spray affected area not more than 3 to 4 times daily Children under 12 years of age: Ask a health professional before use. Children under 2 years of age: Do not use",
+    "warnings": "Warnings For external use only Flammable Do not use near heat, fire, flame, sparks or while smoking Do not use If you are allergic to any ingredients of this product Ask a doctor before use if you have sensitive skin or kidney problems Stop use and ask a doctor if condition worsens, redness is present, irritation develops, symptoms persist for more than 7 days or clear up and occur again within a few days, you experience signs of skin injury, such as pain, swelling, or blistering where the product was applied. When using this product use only as directed. Read and follow all directions and warnings on this label do not allow contact with the eyes and mucous membranes do not apply to wounds or damaged, broken or irritated skin do not apply to irritated skin or if excessive irration develops do not bandage tightly or apply local heat (such as heating pads) or a medicated patch to area of use avoid spraying on face avoid inhalation of spray avoid applying to skin folds do not use at the same time as other topical analgesics If pregnant or breast-feeding ask a health professional before use. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center immediately (1-800-222-1222).",
+    "do_not_use": "Do not use If you are allergic to any ingredients of this product",
+    "ask_doctor": "Ask a doctor before use if you have sensitive skin or kidney problems",
+    "when_using": "When using this product use only as directed. Read and follow all directions and warnings on this label do not allow contact with the eyes and mucous membranes do not apply to wounds or damaged, broken or irritated skin do not apply to irritated skin or if excessive irration develops do not bandage tightly or apply local heat (such as heating pads) or a medicated patch to area of use avoid spraying on face avoid inhalation of spray avoid applying to skin folds do not use at the same time as other topical analgesics",
+    "stop_use": "Stop use and ask a doctor if condition worsens, redness is present, irritation develops, symptoms persist for more than 7 days or clear up and occur again within a few days, you experience signs of skin injury, such as pain, swelling, or blistering where the product was applied.",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding ask a health professional before use."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "medicine": "sennosides",
+  "brand_names": [
+    "Laxative"
+  ],
+  "manufacturer": [
+    "Rite Aid Corporation"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "8f586ea5-c7c0-4729-94b2-af13e56d006b",
+  "effective_date": "20261208",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f586ea5-c7c0-4729-94b2-af13e56d006b",
+  "sections": {
+    "purpose": "Purpose Stimulant laxative",
+    "indications_and_usage": "Uses relieves occasional constipation (irregularity) generally produces bowel movement in 6 to 12 hours",
+    "dosage_and_administration": "Directions do not take more than directed swallow tablet(s) with a glass of water swallow tablet(s) whole; do not crush, break, or chew adults and children 12 years and over 2 tablets once or twice daily children 6 to under 12 years 1 tablet once or twice daily children under 6 years ask a doctor",
+    "warnings": "Warnings Do not use laxative products when abdominal pain, nausea, or vomiting are present unless directed by a doctor. Ask a doctor before use if you have noticed a sudden change in bowel habits that persists over a period of 2 weeks. Ask a doctor or pharmacist before use if you are taking any other drug. Laxatives may affect how other drugs work. Take this product 2 or more hours before or after other drugs. When using this product, do not use for a period longer than 1 week. Stop use and ask a doctor if rectal bleeding or failure to have a bowel movement occur after use of a laxative. These may be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "do_not_use": "Do not use laxative products when abdominal pain, nausea, or vomiting are present unless directed by a doctor.",
+    "ask_doctor": "Ask a doctor before use if you have noticed a sudden change in bowel habits that persists over a period of 2 weeks.",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking any other drug. Laxatives may affect how other drugs work. Take this product 2 or more hours before or after other drugs.",
+    "when_using": "When using this product, do not use for a period longer than 1 week.",
+    "stop_use": "Stop use and ask a doctor if rectal bleeding or failure to have a bowel movement occur after use of a laxative. These may be signs of a serious condition.",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use.",
+    "storage_and_handling": "Other information each tablet contains: calcium 35 mg TAMPER EVIDENT: DO NOT USE IF OUTER PACKAGE IS OPENED OR BLISTER IS TORN OR BROKEN store at 25\u00b0C (77\u00b0F); excursions permitted between 15\u00b0-30\u00b0C (59\u00b0-86\u00b0F) see end flap for expiration date and lot number"
+  }
+}

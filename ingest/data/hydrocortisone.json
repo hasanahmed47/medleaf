@@ -1,25 +1,26 @@
 {
   "medicine": "hydrocortisone",
   "brand_names": [
-    "CVS Cools Itch Fast"
+    "LEADER HYDROCORTISONE WITH ALOE"
   ],
   "manufacturer": [
-    "CVS Pharmacy, Inc."
+    "LEADER"
   ],
   "product_type": [
     "HUMAN OTC DRUG"
   ],
-  "set_id": "8a4544df-bbba-47d2-ada0-352757abc91f",
-  "effective_date": "20261208",
-  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a4544df-bbba-47d2-ada0-352757abc91f",
+  "set_id": "39916470-15bf-4bd0-96e2-b909d68cf9c4",
+  "effective_date": "20261214",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39916470-15bf-4bd0-96e2-b909d68cf9c4",
   "sections": {
-    "purpose": "Uses for the temporary relief of itching associated with minor skin irritations, inflammation, and rashes due to: eczema insect bites poison ivy posion oak poison sumac soaps jewlery detergents cosmetics psoriasis seborrheic dematitis temporarily relievs external anal and genital itching other uses of this product should be only under the advice and supervision of a doctor",
-    "indications_and_usage": "Directions for itching of skin irritation, inflammation, and rashes: adults and children 2 years of age and older: apply to affected area not more than 3 to 4 times daily children under 2 years of age: ask a doctor for external anal and genital itching, adults: when practical, clean the affected area with mild soap and warm water and rinse thoroughly gently dry by patting or blotting with toilet tissure or a soft cloth before applying apply to affected area not more than 3 to 4 times daily children under 12 years of age: consult a doctor",
-    "dosage_and_administration": "DISTRIBUTED BY: ONE CVS DRIVE WOONSOCKET, RI 02895 USA",
-    "warnings": "Warnings For external use only",
-    "do_not_use": "Do not use in the genital area if you have a vaginal discharge. Consult a doctor. for the treatment of diaper rash. Consult a doctor. more than directed unless directed by a doctor",
-    "when_using": "When using this product avoid contact with the eyes do not put directly into the rectum by using fingers or any mechanical device or applicator",
-    "stop_use": "Stop use and ask a doctor if stop use and ask a doctor if condition worsens, symptoms persist for more than 7 days or clear up and occur again within a few days, and do not begin use of any other hydrocortisone product unless you have asked a doctor rectal bleeding occurs",
-    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use."
+    "purpose": "Purpose Antipruritic (anti-itch)",
+    "indications_and_usage": "Uses for the temporary relief of itching associated with minor skin irritations, inflammation, and rashes due to eczema, insect bites, poison ivy, poison oak, poison sumac, soaps, detergents, cosmetics, jewelry and for external anal and genital itching.",
+    "dosage_and_administration": "Directions For itching associated with minor skin irritations, inflammation, and rashes: Adults and children 2 years of age and older: apply to affected area not more than 3 to 4 times daily Children under 2 years of age: Consult a doctor For external anal and genital itching: Adults and children 12 years of age and older: when practical, cleanse the affected area with mild soap or warm water and rinse thoroughly or by patting or blotting with an appropriate cleansing pad gently dry by patting or blotting with toilet tissue or a soft cloth before application of this product apply to affected area not more than 3 to 4 times daily Children under 12 years of age: Consult a doctor",
+    "warnings": "Warnings For external use only. Avoid contact with eyes. Do not use if you have a vaginal discharge. Consult a doctor. When using this product do not exceed the recommended daily dosage unless directed by a doctor do not put into the rectum by using fingers or any mechanical device or applicator Stop use and ask a doctor if condition worsens symptoms persist for more than 7 days or clear up and occurs again within a few days bleeding occurs If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away: 800-222-1222.",
+    "do_not_use": "Do not use if you have a vaginal discharge. Consult a doctor.",
+    "when_using": "When using this product do not exceed the recommended daily dosage unless directed by a doctor do not put into the rectum by using fingers or any mechanical device or applicator",
+    "stop_use": "Stop use and ask a doctor if condition worsens symptoms persist for more than 7 days or clear up and occurs again within a few days bleeding occurs",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use.",
+    "storage_and_handling": "Other information Store at 15 to 30\u00b0C (59 to 86\u00b0F). Tamper Evident: DO NOT USE IF SEAL ON TUBE IS BROKEN OR MISSING."
   }
 }

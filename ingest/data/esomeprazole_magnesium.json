@@ -1,26 +1,25 @@
 {
   "medicine": "esomeprazole magnesium",
   "brand_names": [
-    "esomeprazole magnesium"
+    "Esomeprazole Magnesium"
   ],
   "manufacturer": [
-    "Meijer Distribution Inc"
+    "YYBA CORP"
   ],
   "product_type": [
     "HUMAN OTC DRUG"
   ],
-  "set_id": "1dd30fec-15f4-44b2-a38f-e59ff4da206d",
-  "effective_date": "20261028",
-  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1dd30fec-15f4-44b2-a38f-e59ff4da206d",
+  "set_id": "4a7f3a55-862f-111f-e063-6294a90a6a44",
+  "effective_date": "20261211",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7f3a55-862f-111f-e063-6294a90a6a44",
   "sections": {
     "purpose": "Purpose Acid reducer",
-    "indications_and_usage": "Uses \u2022 treats frequent heartburn (occurs 2 or more days a week) \u2022 not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect",
-    "dosage_and_administration": "Directions \u2022 adults 18 years of age and older \u2022 this product is to be used once a day (every 24 hours), every day for 14 days \u2022 may take 1 to 4 days for full effect 14-Day Course of Treatment \u2022 swallow 1 capsule with a glass of water before eating in the morning \u2022 take every day for 14 days \u2022 do not take more than 1 capsule a day \u2022 swallow whole. Do not crush or chew capsules. \u2022 do not use for more than 14 days unless directed by your doctor Repeated 14-Day Courses (if needed) \u2022 you may repeat a 14-day course every 4 months \u2022 do not take for more than 14 days or more often than every 4 months unless directed by a doctor \u2022 children under 18 years of age: ask a doctor before use. Heartburn in children may sometimes be caused by a serious condition.",
-    "warnings": "Warnings Allergy alert: \u2022 Do not use if you are allergic to esomeprazole. \u2022 Esomeprazole may cause severe skin reactions. Symptoms may include: \u2022 skin reddening \u2022 blisters \u2022 rash If an allergic reaction occurs, stop use and seek medical help right away. Do not use if you have: \u2022 trouble or pain swallowing food, vomiting with blood, or bloody or black stools \u2022 heartburn with lightheadedness, sweating or dizziness \u2022 chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness \u2022 frequent chest pain These may be signs of a serious condition. See your doctor. Ask a doctor before use if you have \u2022 had heartburn over 3 months. This may be a sign of a more serious condition. \u2022 frequent wheezing, particularly with heartburn \u2022 unexplained weight loss \u2022 nausea or vomiting \u2022 stomach pain Ask a doctor or pharmacist before use if you are \u2022 taking a prescription drug. Acid reducers may interact with certain prescription drugs. Stop use and ask a doctor if \u2022 your heartburn continues or worsens \u2022 you need to take this product for more than 14 days \u2022 you need to take more than 1 course of treatment every 4 months \u2022 you get diarrhea \u2022 you develop a rash or joint pain If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222).",
-    "do_not_use": "Do not use if you have: \u2022 trouble or pain swallowing food, vomiting with blood, or bloody or black stools \u2022 heartburn with lightheadedness, sweating or dizziness \u2022 chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness \u2022 frequent chest pain These may be signs of a serious condition. See your doctor.",
-    "ask_doctor": "Ask a doctor before use if you have \u2022 had heartburn over 3 months. This may be a sign of a more serious condition. \u2022 frequent wheezing, particularly with heartburn \u2022 unexplained weight loss \u2022 nausea or vomiting \u2022 stomach pain",
-    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are \u2022 taking a prescription drug. Acid reducers may interact with certain prescription drugs.",
-    "stop_use": "Stop use and ask a doctor if \u2022 your heartburn continues or worsens \u2022 you need to take this product for more than 14 days \u2022 you need to take more than 1 course of treatment every 4 months \u2022 you get diarrhea \u2022 you develop a rash or joint pain",
-    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use."
+    "indications_and_usage": "Uses Treats frequent heartburn (occurs 2 or more days a week) Not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect",
+    "dosage_and_administration": "Directions adults 18 years of age and older this product is to be used once a day (every 24 hours), every day for 14 days may take 1 to 4 days for full effect 14-Day Course of Treatment: swallow 1 capsule with a glass of water before eating in the morning take every day for 14 days do not take more than 1 capsule a day swallow whole. Do not crush or chew capsules do not use for more than 14 days unless directed by your doctor. Repeated 14-Day Courses (if needed): you may repeat a 14-day course every 4 months do not take for more than 14 days or more often than every 4 months unless directed by a doctor. children under 18 years of age: ask a doctor before use. Heartburn in children may sometimes be caused by a serious condition.",
+    "warnings": "Warnings Allergy alert: Do not use if you are allergic to esomeprazole. Esomeprazole may cause severe skin reactions. Symptoms may include: Skin reddening blisters rash. If an allergic reaction occurs, stop use and seek medical help right away.",
+    "do_not_use": "Do not use if you have: trouble or pain swallowing food, vomiting with blood, or bloody or black stools heartburn with lightheadedness, sweating or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain. Note: These may be signs of a serious condition. See your doctor.",
+    "ask_doctor": "Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs.",
+    "storage_and_handling": "Other information read the directions and warnings before use keep the carton. It contains important information. store at 20-25\u00b0C (68-77\u00b0F) Meets USP dissolution test 2"
   }
 }

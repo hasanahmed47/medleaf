@@ -1,0 +1,24 @@
+{
+  "medicine": "nystatin",
+  "brand_names": [
+    "NYSTATIN"
+  ],
+  "manufacturer": [
+    "Padagis US LLC"
+  ],
+  "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+  ],
+  "set_id": "591b010a-1197-4f55-b110-08139cb88f15",
+  "effective_date": "20261123",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=591b010a-1197-4f55-b110-08139cb88f15",
+  "sections": {
+    "indications_and_usage": "INDICATIONS AND USAGE Nystatin Oral Suspension is indicated for the treatment of candidiasis in the oral cavity.",
+    "dosage_and_administration": "DOSAGE AND ADMINISTRATION INFANTS: 2 mL (200,000 units) four times daily (in infants and young children, use dropper to place one-half of dose in each side of mouth and avoid feeding for 5 to 10 minutes). NOTE: Limited clinical studies in premature and low birth weight infants indicate that 1 mL four times daily is effective. CHILDREN AND ADULTS: 4 to 6 mL (400,000 to 600,000 units) four times daily (one-half of dose in each side of mouth). The preparation should be retained in the mouth as long as possible before swallowing. Continue treatment for at least 48 hours after perioral symptoms have disappeared and cultures demonstrate eradication of Candida albicans .",
+    "contraindications": "CONTRAINDICATIONS The preparation is contraindicated in patients with a history of hypersensitivity to any of its components",
+    "adverse_reactions": "ADVERSE REACTIONS Nystatin is well tolerated even with prolonged therapy. Oral irritation and sensitization have been reported (See PRECAUTIONS: General ). Gastrointestinal: Diarrhea (including one case of bloody diarrhea), nausea, vomiting, gastrointestinal upset/disturbances. Dermatologic: Rash, including urticaria has been reported rarely. Stevens-Johnson syndrome has been reported very rarely. Other: Tachycardia, bronchospasm, facial swelling, and non-specific myalgia have also been reported.",
+    "pregnancy": "Pregnancy Teratogenic Effects Animal reproduction studies have not been conducted with nystatin oral suspension. It is also not known whether nystatin oral suspension can cause fetal harm when administered to a pregnant woman or can affect reproduction capacity. Nystatin oral suspension should be given to a pregnant woman only if clearly needed.",
+    "pediatric_use": "Pediatric Use See DOSAGE AND ADMINISTRATION.",
+    "storage_and_handling": "Storage Store at 20\u00b0C to 25\u00b0C (68\u00b0F to 77\u00b0F) with excursions permitted between 15\u00b0C to 30\u00b0C (59\u00b0F to 86\u00b0F) [See USP Controlled Room Temperature]. DO NOT FREEZE To report SUSPECTED ADVERSE REACTIONS, contact Padagis\u00ae at 1-866-634-9120 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch. Manufactured for Padagis \u00ae Minneapolis, MN 55427 www.padagis.com Rev 10-26 57T16 RC F2"
+  }
+}

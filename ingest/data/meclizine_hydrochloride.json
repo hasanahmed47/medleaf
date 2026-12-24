@@ -1,0 +1,26 @@
+{
+  "medicine": "meclizine hydrochloride",
+  "brand_names": [
+    "Meclizine Hydrochloride"
+  ],
+  "manufacturer": [
+    "PD-Rx Pharmaceuticals, Inc."
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "a9ad5d27-306d-48ca-a10d-0a0415d08f05",
+  "effective_date": "20260914",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9ad5d27-306d-48ca-a10d-0a0415d08f05",
+  "sections": {
+    "purpose": "Purpose Antiemetic",
+    "indications_and_usage": "Uses prevents and treats nausea, vomiting or dizziness due to motion sickness",
+    "dosage_and_administration": "Directions \uf06e Dosage should be taken one hour before travel starts adults and children 12 years of age and over chew 1 to 2 tablets once daily, or as directed by a doctor children under 12 years of age do not give to children under 12 years of age unless directed by a doctor",
+    "warnings": "Warnings Do not use for children under 12 years of age unless directed by a doctor Ask a doctor before use if you have \uf06e glaucoma \uf06e a breathing problem such as emphysema or chronic bronchitis \uf06e trouble urinating due to an enlarged prostate gland Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers When using this product \uf06e drowsiness may occur \uf06e alcohol, sedatives, and tranquilizers may increase drowsiness \uf06e avoid alcoholic drinks \uf06e use caution when driving a motor vehicle or operating machinery If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222).",
+    "do_not_use": "Do not use for children under 12 years of age unless directed by a doctor",
+    "ask_doctor": "Ask a doctor before use if you have \uf06e glaucoma \uf06e a breathing problem such as emphysema or chronic bronchitis \uf06e trouble urinating due to an enlarged prostate gland",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers",
+    "when_using": "When using this product \uf06e drowsiness may occur \uf06e alcohol, sedatives, and tranquilizers may increase drowsiness \uf06e avoid alcoholic drinks \uf06e use caution when driving a motor vehicle or operating machinery",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "medicine": "simethicone",
+  "brand_names": [
+    "ultra strength gas relief"
+  ],
+  "manufacturer": [
+    "BIONPHARMA INC."
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "4e6ac834-9ce3-1b54-e063-6294a90a9dff",
+  "effective_date": "20261211",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e6ac834-9ce3-1b54-e063-6294a90a9dff",
+  "sections": {
+    "purpose": "Purpose Antigas",
+    "indications_and_usage": "Uses relieves bloating, pressure, fullness, commonly referred to as gas.",
+    "dosage_and_administration": "Directions \u25a0 adults: swallow with water 1 capsule or 2 capsules as needed after meals and at bedtime \u25a0 do not exceed 2 capsules in 24 hours except under the advice and supervision of a physician",
+    "warnings": "Warnings",
+    "ask_doctor": "Stop use and ask a doctor if condition persists.",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use.",
+    "storage_and_handling": "Other information \u25a0 store at 20\u00b0-25\u00b0C (68\u00b0-77\u00b0F) \u25a0 protect from light, heat and moisture."
+  }
+}

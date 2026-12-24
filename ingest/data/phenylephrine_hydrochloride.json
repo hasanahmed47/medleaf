@@ -1,0 +1,27 @@
+{
+  "medicine": "phenylephrine hydrochloride",
+  "brand_names": [
+    "Extra Strength Sinus Relief Nasal Decongestant"
+  ],
+  "manufacturer": [
+    "CARDINAL HEALTH"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "0d8a009c-30b5-4f12-90bd-f8aa1110243f",
+  "effective_date": "20261111",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d8a009c-30b5-4f12-90bd-f8aa1110243f",
+  "sections": {
+    "purpose": "Purpose Nasal decongestant",
+    "indications_and_usage": "Uses \u25aa temporarily relieves nasal congestion: \u25aa due to common cold \u25aa due to hay fever or other upper respiratory allergies (allergic rhinitis) \u25aa temporarily relieves stuffy nose. \u25aa helps clear nasal passages; shrinks swollen membranes \u25aa temporarily restores freer breathing through the nose \u25aa helps decongest sinus openings and passages; temporarily relieves sinus congestion and pressure",
+    "dosage_and_administration": "Directions \u25aa Use only as directed \u25aa to spray, squeeze bottle quickly and firmly \u25aa adults and children 12 years older: 2 or 3 sprays in each nostril not more often than every 4 hours. \u25aa children under 12 years : ask a doctor",
+    "warnings": "Warnings Do Not Use If you have ever had an allergic reaction to this product or any of its ingredients",
+    "do_not_use": "Do Not Use If you have ever had an allergic reaction to this product or any of its ingredients",
+    "ask_doctor": "Ask a doctor before use if you have \u25aa heart disease \u25aa high blood pressure \u25aa thyroid disease \u25aa diabetes \u25aa trouble urinating due to an enlarged prostate gland \u25aa difficulty in urination due to enlargement of the prostate gland",
+    "when_using": "When using this product \u25aa do not exceed recommended dosage \u25aa do not use for more than 3 days. Use only as directed. Frequent or prolonged use may cause nasal congestion to recur or worsen \u25aa temporary discomfort may occur such as burning, stinging, sneezing and increase in nasal discharge \u25aa use of this container by more than one person may spread infection",
+    "stop_use": "Stop use and ask a doctor if symptoms persist for more than 3 days.",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding ask a health professional before use.",
+    "storage_and_handling": "Other information \u25aa store at room temperature \u25aa Protect from light."
+  }
+}

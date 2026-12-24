@@ -1,0 +1,27 @@
+{
+  "medicine": "camphor",
+  "brand_names": [
+    "Vaporizing"
+  ],
+  "manufacturer": [
+    "Meijer, Inc."
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "7afc98d7-f64f-42d5-9022-28ad6b01db8a",
+  "effective_date": "20260219",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7afc98d7-f64f-42d5-9022-28ad6b01db8a",
+  "sections": {
+    "purpose": "Purpose Cough suppressant",
+    "indications_and_usage": "Use temporarily relieves cough associated with a cold",
+    "dosage_and_administration": "Directions see important warnings under \"When using this product\" adults and children 2 years and older: use 1 tablespoon of solution for each quart of water or 1 1/2 teaspoons of solution for each pint of water add solution directly to cold water only in a hot steam vaporizer follow manufacturer's directions for using vaporizer breathe in medicated vapors may be repeated up to 3 times a day children uner 2 years: ask a doctor",
+    "warnings": "Warnings For External use only For steam inhalation only. Do not take by mouth.",
+    "warnings_and_cautions": "Flammable keep away from fire or flame",
+    "ask_doctor": "Ask a doctor a persistent or chronic cough such as occurs with smoking, emphysema or asthma a cough that occurs with too much phlegm (mucus)",
+    "when_using": "When using this product do not heat microwave use near open flame add to hot water or any container where heating water except when adding to cold water only in a hot steam vaporizer. May cause splattering and result in burns.",
+    "stop_use": "Stop use and ask a doctor if cough persists for more than 1 week, tends to recur or is accompanied by fever, rash or persistant headache. A persistant cough may be a sign of a serious condition.",
+    "adverse_reactions": "Adverse Reactoions DIST. BY MEIJER DISTRIBUTION, INC. GRAND RAPIDS, MI 49544 www.meijer.com",
+    "storage_and_handling": "Other information close container tightly and store at room temperature away from heat"
+  }
+}

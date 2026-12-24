@@ -1,0 +1,26 @@
+{
+  "medicine": "ketoconazole",
+  "brand_names": [
+    "Nizoral"
+  ],
+  "manufacturer": [
+    "Kramer Laboratories"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "f5c8c5b4-49bd-4dc7-8c29-8f1317c6ef88",
+  "effective_date": "20261219",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5c8c5b4-49bd-4dc7-8c29-8f1317c6ef88",
+  "sections": {
+    "purpose": "Active ingredient Purpose Ketoconazole 1% w/w Anti-dandruff shampoo",
+    "indications_and_usage": "Uses controls flaking, scaling and itching associated with dandruff",
+    "dosage_and_administration": "Directions adults and children 12 years and over wet hair thoroughly apply shampoo, generously lather, rinse thoroughly. Repeat use every 3-4 days for up to 8 weeks or as directed by a doctor. Then use only as needed to control dandruff children under 12 years ask a doctor",
+    "warnings": "Warnings For external use only",
+    "do_not_use": "Do not use on scalp that is broken or inflamed if you are allergic to ingredients in this product",
+    "ask_doctor": "Stop use and ask a doctor if rash appears condition worsens or does not improve in 2-4 weeks",
+    "when_using": "When using this product avoid contact with eyes if product gets into eyes, rinse thoroughly with water",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a doctor before use.",
+    "storage_and_handling": "Other information store at 20\u00b0C to 25\u00b0C (68\u00b0F-77\u00b0F) see top panel for lot number and expiration date"
+  }
+}

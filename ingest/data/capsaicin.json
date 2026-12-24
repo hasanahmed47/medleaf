@@ -1,0 +1,26 @@
+{
+  "medicine": "capsaicin",
+  "brand_names": [
+    "CVS CAPSAICIN"
+  ],
+  "manufacturer": [
+    "CVS PHARMACY"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "9b551fe3-3842-482a-9042-63de5ad39884",
+  "effective_date": "20261208",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b551fe3-3842-482a-9042-63de5ad39884",
+  "sections": {
+    "purpose": "For the temporary relief of minor pain associated with: Arthritis Simple backache Muscle strains Sprains Bruises",
+    "indications_and_usage": "Directions Adults and children over 18 years: use only as directed apply to affected area massage into painful area until thoroughly absorbed repeat as necessary, but no more than 3 to 4 times daily wash hands with soap and water after applying children under 18 years of age: ask a doctor",
+    "dosage_and_administration": "Distributed by: CVS Pharmacy, Inc. One CVS Drive, Woonsocket, RI 02895 www.cvs.com Made in China",
+    "warnings": "Warnings For external use only",
+    "do_not_use": "Do not use on wounds, damaged, broken or irritated skin with a heating pad if you are allergic to capsicum or chili peppers",
+    "when_using": "When using this product avoid contact with eyes and mucous membranes do not bandage tightly a transient burning sensation may occur upon applications but generally disappears in several days do not expose the treated area to heat or direct sunlight",
+    "stop_use": "Stop use and ask a doctor if condition worsens symptoms persist for more than 7 days or clear up and occur again within a few days redness is present or irritation develops a severe burning sensation occurs",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use.",
+    "storage_and_handling": "Other information store at room temperature Lot No. and Exp. Date: see box or crimp of tube save carton for complete Drug Facts information"
+  }
+}

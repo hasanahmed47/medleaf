@@ -1,0 +1,25 @@
+{
+  "medicine": "calcium carbonate",
+  "brand_names": [
+    "PhysiciansCare Antacid"
+  ],
+  "manufacturer": [
+    "Acme United Corporation"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "0e78664a-ccbb-4b8b-a533-a78d243f8ce8",
+  "effective_date": "20261218",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e78664a-ccbb-4b8b-a533-a78d243f8ce8",
+  "sections": {
+    "purpose": "Purpose Antacid",
+    "indications_and_usage": "Uses relieves \u25a0 acid indigestion \u25a0 sour stomach \u25a0 heartburn \u25a0 upset stomach associated with these symptoms",
+    "dosage_and_administration": "Directions do not use more than directed Adults and children (12 years and older) Chew 2 tablets every 2 or 3 hours as symptoms occur or as directed by a physician. Do not take more than 19 tablets in 24 hours. Children under 12 years: Do not give to children under 12 years of age",
+    "warnings": "Warnings",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking a prescription drug. Antacids may interact with certain prescription drugs.",
+    "when_using": "When using this product do not take more than 19 tablets in 24 hours do not use the maximum dosage for more than 2 weeks except under the advice and supervision of a physician do not exceed recommended dosage",
+    "stop_use": "Stop using this product and ask a doctor if symptoms last more than 2 weeks",
+    "pregnancy_or_breast_feeding": "If you are pregnant or breastfeeding, ask a health professional before use."
+  }
+}

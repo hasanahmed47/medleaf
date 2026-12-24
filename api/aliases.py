@@ -21,7 +21,7 @@ ALIASES = {
     "losartan potassium": ["losartan", "cozaar"],
     "atorvastatin calcium": ["atorvastatin", "lipitor"],
     "loperamide hydrochloride": ["loperamide", "imodium"],
-        "amoxicillin and clavulanate potassium": ["clavulanate", "augmentin", "amoxiclav"],
+    "amoxicillin and clavulanate potassium": ["clavulanate", "augmentin", "amoxiclav"],
     "cefixime": ["cefixime", "cefspan", "suprax"],
     "cefuroxime axetil": ["cefuroxime", "zinnat", "ceftin"],
     "cephalexin": ["cephalexin", "keflex"],
@@ -67,16 +67,75 @@ ALIASES = {
     "sertraline hydrochloride": ["sertraline", "zoloft"],
     "escitalopram oxalate": ["escitalopram", "lexapro", "cipralex"],
     "budesonide": ["budesonide", "pulmicort"],
+    "benzocaine": ["benzocaine", "cepacol", "anbesol"],
+    "phenol": ["phenol", "chloraseptic"],
+    "phenylephrine hydrochloride": ["phenylephrine"],
+    "diphenhydramine hydrochloride": ["diphenhydramine", "benadryl"],
+    "menthol": ["menthol", "halls", "vaporub"],
+    "oxymetazoline hydrochloride": ["oxymetazoline", "afrin"],
+    "calcium carbonate": ["calcium carbonate", "tums", "rolaids"],
+    "magnesium hydroxide": ["magnesium hydroxide", "milk of magnesia", "maalox", "mylanta"],
+    "aluminum hydroxide": ["aluminum hydroxide", "aluminium hydroxide", "maalox", "mylanta"],
+    "simethicone": ["simethicone", "gas x"],
+    "bismuth subsalicylate": ["bismuth subsalicylate", "pepto bismol", "pepto"],
+    "bisacodyl": ["bisacodyl", "dulcolax"],
+    "sennosides": ["sennosides", "senna", "senokot"],
+    "polyethylene glycol 3350": ["polyethylene glycol", "miralax", "peg 3350"],
+    "docusate sodium": ["docusate", "colace"],
+    "meclizine hydrochloride": ["meclizine", "antivert", "bonine"],
+    "dimenhydrinate": ["dimenhydrinate", "dramamine"],
+    "lidocaine": ["lidocaine", "lignocaine", "xylocaine"],
+    "methyl salicylate": ["methyl salicylate", "salonpas", "bengay"],
+    "camphor": ["camphor", "vicks", "vaporub"],
+    "capsaicin": ["capsaicin", "zostrix"],
+    "cyclobenzaprine hydrochloride": ["cyclobenzaprine", "flexeril"],
+    "gabapentin": ["gabapentin", "neurontin"],
+    "pregabalin": ["pregabalin", "lyrica"],
+    "clotrimazole": ["clotrimazole", "canesten", "lotrimin"],
+    "miconazole nitrate": ["miconazole", "daktarin", "monistat"],
+    "terbinafine hydrochloride": ["terbinafine", "lamisil"],
+    "bacitracin": ["bacitracin"],
+    "mupirocin": ["mupirocin", "bactroban"],
+    "permethrin": ["permethrin", "lyclear"],
+    "tetrahydrozoline hydrochloride": ["tetrahydrozoline", "visine"],
+    "ketoconazole": ["ketoconazole", "nizoral"],
+    "nystatin": ["nystatin", "mycostatin"],
+    "enalapril maleate": ["enalapril", "vasotec", "renitec"],
+    "nifedipine": ["nifedipine", "adalat", "procardia"],
+    "spironolactone": ["spironolactone", "aldactone"],
+    "pioglitazone": ["pioglitazone", "actos"],
+    "empagliflozin": ["empagliflozin", "jardiance"],
+    "fluoxetine hydrochloride": ["fluoxetine", "prozac"],
+    "amitriptyline hydrochloride": ["amitriptyline", "elavil"],
+    "tamsulosin hydrochloride": ["tamsulosin", "flomax"],
+    "ferrous sulfate": ["ferrous sulfate", "ferrous sulphate"],
+    "folic acid": ["folic acid", "folate"],
+    "sulfamethoxazole and trimethoprim": ["cotrimoxazole", "co trimoxazole", "septran", "septrin", "bactrim"],
+    "nitrofurantoin": ["nitrofurantoin", "macrobid", "furadantin"],
+    "tinidazole": ["tinidazole", "tindamax", "fasigyn"],
+    "acyclovir": ["acyclovir", "aciclovir", "zovirax"],
+    "oseltamivir phosphate": ["oseltamivir", "tamiflu"],
+    "mebendazole": ["mebendazole", "vermox", "emverm"],
 }
 
 WORD = re.compile(r"[a-z0-9]+")
 
 
+def normalize(text):
+    return " ".join(WORD.findall(text.lower()))
+
+
+PADDED_NAMES = {
+    medicine: [f" {normalize(name)} " for name in names]
+    for medicine, names in ALIASES.items()
+}
+
+
 def find_medicines(question):
-    words = set(WORD.findall(question.lower()))
+    padded = f" {normalize(question)} "
     found = []
-    for medicine, names in ALIASES.items():
-        if any(name in words for name in names):
+    for medicine, names in PADDED_NAMES.items():
+        if any(name in padded for name in names):
             found.append(medicine)
     return found
 

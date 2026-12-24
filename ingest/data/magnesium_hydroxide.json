@@ -1,0 +1,24 @@
+{
+  "medicine": "magnesium hydroxide",
+  "brand_names": [
+    "Equate Gentle Laxative Soft chew"
+  ],
+  "manufacturer": [
+    "Walmart"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "0997c1b7-16db-7db7-e063-6294a90a5928",
+  "effective_date": "20261203",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0997c1b7-16db-7db7-e063-6294a90a5928",
+  "sections": {
+    "purpose": "Purpose Saline laxative",
+    "indications_and_usage": "Uses for relief of occasional constipation (irregularity) this product generally produces bowel movement in 1/2 to 6 hours",
+    "dosage_and_administration": "Directions drink a full glass (8 oz) of liquid with each dose dose may be taken as a single daily dose or in divided doses do not exceed the maximum recommended daily dose in a 24 hour period adults and children 12 years of age and over - 2 to 4 chews children 6 to 12 years of age - 1 to 2 chews children under 6 years of age - ask a doctor",
+    "warnings": "Warnings Ask a doctor or pharmacist before use if you have kidney disease a magnesium-restricted diet stomach pain, nausea or vomiting noticed a sudden change in bowel habits that last over 2 weeks Do not give to children under 5 years of age unless directed by a doctor",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking a prescription drug. This product may interact with certain prescription drugs.",
+    "stop_use": "Stop use and ask doctor if you have rectal bleeding or fail to have a bowel movement after using this product. These could be signs of a serious condition. you need to use a laxative more than 1 week",
+    "pregnancy_or_breast_feeding": "If you are pregnant or breast-feeding, ask a health professional before use."
+  }
+}

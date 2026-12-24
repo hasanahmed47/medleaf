@@ -1,0 +1,26 @@
+{
+  "medicine": "bacitracin",
+  "brand_names": [
+    "Zapotol Bacitracin"
+  ],
+  "manufacturer": [
+    "Zapatol Corp."
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "c8704895-8819-49ac-8baa-5b97be1d00aa",
+  "effective_date": "20261207",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8704895-8819-49ac-8baa-5b97be1d00aa",
+  "sections": {
+    "purpose": "Uses First aid to help prevent infection in minor cuts scrapes burns",
+    "indications_and_usage": "Directions clean the affected area apply a small amount of this product (an amount equal to the surface area of the tip of a finger) on the area 1 to 3 times daily may be covered with a sterile bandage",
+    "dosage_and_administration": "DISTRIBUTED BY: Productos Zapotol Corp. Palmdate, CA Made in China",
+    "warnings": "Warnings For external use only",
+    "do_not_use": "Do not use in the eyes over large areas of the body if you are allergic to any of the ingredients",
+    "ask_doctor": "Ask a doctor before use if you need to use longer than 1 week condition persists or gets worse rash or other allergic reaction develops",
+    "stop_use": "Stop use and ask a doctor if the condition persists or gets worse a rash or other allergic reaction develops",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use.",
+    "storage_and_handling": "Other Information Store at 20\u00b0C to 25\u00b0C (68\u00b0F to 77\u00b0F) keep carton for future reference tamper evident: do not use if carton or foil under cap is broker or missing"
+  }
+}

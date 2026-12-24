@@ -1,0 +1,28 @@
+{
+  "medicine": "bismuth subsalicylate",
+  "brand_names": [
+    "Kaopectate"
+  ],
+  "manufacturer": [
+    "KRAMER LABORATORIES"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "18b79c8c-b2fd-449b-a154-7158c9b13cdd",
+  "effective_date": "20261219",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18b79c8c-b2fd-449b-a154-7158c9b13cdd",
+  "sections": {
+    "purpose": "Purposes Anti-diarrheal Upset stomach reliever",
+    "indications_and_usage": "Uses relieves: traveler's diarrhea diarrhea upset stomach due to overindulgence in food and drink including: heartburn indigestion nausea gas belching fullness",
+    "dosage_and_administration": "Directions shake well immediately before each use only use pre-measured dose cup adults and children 12 years of age and older: 1 dose (30 mL) every hour as needed. do not exceed 4 doses (120 mL) in 24 hours use until diarrhea stops but not more than 2 days children under 12 years: ask a doctor drink plenty of clear fluids to help prevent dehydration caused by diarrhea",
+    "warnings": "Warnings Reye's syndrome: Children and teenagers who have or are recovering from chicken pox or flu-like symptoms should not use this product. When using this product, if changes in behavior with nausea and vomiting occur, consult a doctor because these symptoms could be an early sign of Reye's syndrome, a rare but serious illness. Allergy Alert: Contains salicylate.",
+    "do_not_use": "Do not take if you are allergic to salicylates (including aspirin) taking other salicylate products\nDo not use if you have an ulcer a bleeding problem bloody or black stool",
+    "ask_doctor": "Ask a doctor before use if you have a sodium-restricted diet fever mucus in the stool",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking any drug for diabetes gout arthritis anticoagulation (thinning the blood)",
+    "when_using": "When using this product a temporary, but harmless, darkening of the stool and/or tongue may occur",
+    "stop_use": "Stop use and ask a doctor if symptoms get worse ringing in the ears or loss of hearing occurs diarrhea lasts more than 2 days",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding ask a health professional before use.",
+    "storage_and_handling": "Other information each 30 mL dose cup contains: sodium 13 mg and salicylate 507 mg store at room temperature 20\u00b0-25\u00b0 C (68\u00b0-77\u00b0 F)"
+  }
+}

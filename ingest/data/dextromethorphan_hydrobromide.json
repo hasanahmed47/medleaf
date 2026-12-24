@@ -1,25 +1,26 @@
 {
   "medicine": "dextromethorphan hydrobromide",
   "brand_names": [
-    "Dextromethorphan Hydrobromide"
+    "Robitussin Direct Cough"
   ],
   "manufacturer": [
-    "GLENMARK THERAPEUTICS INC., USA"
+    "Haleon US Holdings LLC"
   ],
   "product_type": [
     "HUMAN OTC DRUG"
   ],
-  "set_id": "baf9e8c3-804e-43d6-837f-37d1246c035f",
-  "effective_date": "20261014",
-  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=baf9e8c3-804e-43d6-837f-37d1246c035f",
+  "set_id": "70c9556b-063a-4fb3-96f6-1d4ffa495ed4",
+  "effective_date": "20260730",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c9556b-063a-4fb3-96f6-1d4ffa495ed4",
   "sections": {
     "purpose": "Purpose Cough suppressant",
     "indications_and_usage": "Use temporarily relieves cough due to minor throat and bronchial irritation as may occur with a cold.",
-    "dosage_and_administration": "Directions \u2022 do not take more than 8 capsules in any 24-hour period \u2022 this adult product is not intended for use in children under 12 years of age age dose adults and children 12 years and over take 2 capsules every 6 to 8 hours, as needed children under 12 years do not use",
-    "warnings": "Warnings",
+    "dosage_and_administration": "Directions do not take more than 8 capsules in any 24-hour period this adult product is not intended for use in children under 12 years of age adults and children 12 years and over take 1 capsule (15 mg) every 4 hours, as required children under 12 years do not use",
+    "warnings": "Warnings Do not use if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product. Ask a doctor before use if you have a cough that occurs with too much phlegm (mucus) a cough that lasts or is chronic as occurs with smoking, asthma, or emphysema Stop use and ask a doctor if cough lasts for more than 7 days, comes back, or is accompanied by fever, rash, or persistent headache. These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away.",
     "do_not_use": "Do not use if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.",
-    "ask_doctor": "Ask a doctor before use if you have \u2022 a cough that occurs with too much phlegm (mucus) \u2022 a cough that lasts or is chronic as occurs with smoking, asthma, or emphysema",
+    "ask_doctor": "Ask a doctor before use if you have a cough that occurs with too much phlegm (mucus) a cough that lasts or is chronic as occurs with smoking, asthma, or emphysema",
     "stop_use": "Stop use and ask a doctor if cough lasts for more than 7 days, comes back, or is accompanied by fever, rash, or persistent headache. These could be signs of a serious condition.",
-    "pregnancy_or_breast_feeding": "If pregnant or breastfeeding, ask a health professional before use."
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding, ask a health professional before use.",
+    "storage_and_handling": "Other information store at 20\u00b0C-25\u00b0C (68\u00b0F -77\u00b0F) avoid excessive heat above 40\u00b0C (104\u00b0F) protect from light"
   }
 }

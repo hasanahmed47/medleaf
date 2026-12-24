@@ -53,6 +53,14 @@ SECTION_RULES = [
         ["drowsy", "drowsiness", "sleepy"],
         ["when_using", "warnings"],
     ),
+    (
+        ["child", "kid", "baby", "infant", "pediatric", "toddler"],
+        ["pediatric_use"],
+    ),
+    (
+        ["store", "storage", "refrigerat", "keep it", "expire"],
+        ["storage_and_handling"],
+    ),
 ]
 
 

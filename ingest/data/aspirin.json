@@ -1,17 +1,17 @@
 {
   "medicine": "aspirin",
   "brand_names": [
-    "HEB Effervescent Pain Relief"
+    "Family Wellness Pain Reliever"
   ],
   "manufacturer": [
-    "H. E. BUTT GROCERY COMPANY"
+    "FAMILY WELLNESS SERVICES, INC."
   ],
   "product_type": [
     "HUMAN OTC DRUG"
   ],
-  "set_id": "03876c71-60ec-3280-e063-6294a90a62dc",
-  "effective_date": "20261210",
-  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03876c71-60ec-3280-e063-6294a90a62dc",
+  "set_id": "075e19f4-1a58-aedd-e063-6294a90af708",
+  "effective_date": "20261211",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=075e19f4-1a58-aedd-e063-6294a90af708",
   "sections": {
     "purpose": "Purpose (in each effervescent tablet) Buffered aspirin 325 mg (NSAID)* . . . . . . . . . . Pain reliever/fever reducer *Nonsteroidal anti-inflammatory drug",
     "indications_and_usage": "Uses \u25a0 for the temporary relief of minor aches and pains due to: \u25a0 headache \u25a0 muscle pain \u25a0 backache \u25a0 toothache \u25a0 menstrual pain \u25a0 colds \u25a0 minor arthritis pain \u25a0 temporarily reduces fever",
@@ -22,6 +22,6 @@
     "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are Ask a doctor or pharmacist before use if you are taking a prescription drug for \u25a0 diabetes \u25a0 gout \u25a0 arthritis",
     "when_using": "When using this product When using this product do not exceed recommended dosage",
     "stop_use": "Stop use and ask a doctor if Stop use and ask a doctor if \u25a0 you experience any of the following signs of stomach bleeding \u25a0 feel faint \u25a0 vomit blood \u25a0 have bloody or black stools \u25a0 have stomach pain that does not get better \u25a0 an allergic reaction occurs. Seek medical help right away. \u25a0 pain lasts for more than 10 days or gets worse \u25a0 fever gets worse or lasts more than 3 days \u25a0 new symptoms occur \u25a0 redness or swelling is present \u25a0 ringing in the ears or a loss of hearing occurs",
-    "pregnancy": "If pregnant or breast-feeding If pregnant or breast-feeding, ask a health professional before use. It is especially important not to use aspirin at 20 weeks or later in pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery."
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding If pregnant or breast-feeding, ask a health professional before use. It is especially important not to use aspirin at 20 weeks or later in pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery."
   }
 }

@@ -1,0 +1,28 @@
+{
+  "medicine": "diphenhydramine hydrochloride",
+  "brand_names": [
+    "Nighttime Sleep Aid"
+  ],
+  "manufacturer": [
+    "WALGREEN COMPANY"
+  ],
+  "product_type": [
+    "HUMAN OTC DRUG"
+  ],
+  "set_id": "048cfa3a-4519-400d-a5ab-ce05c9cc4ec8",
+  "effective_date": "20261124",
+  "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=048cfa3a-4519-400d-a5ab-ce05c9cc4ec8",
+  "sections": {
+    "purpose": "Purpose Nighttime sleep-aid",
+    "indications_and_usage": "Uses \u25aa for the relief of occasional sleeplessness \u25aa reduces time to fall asleep if you have difficulty falling asleep",
+    "dosage_and_administration": "Directions \u25aa take only one dose per day (24 hours) \u25aa only use the dose cup provided adults & children 12 yrs & over 30 mL at bed time if needed or as directed by a doctor children under 12 yrs do not use",
+    "warnings": "Warnings Do not use \u25aa for children under 12 years of age \u25aa with any other product containing diphenhydramine, even one used on skin Ask a doctor before use if you have \u25aa a breathing problem such as emphysema or chronic bronchitis \u25aa glaucoma \u25aa difficulty in urination due to enlargement of the prostate gland Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers When using this product \u25aa avoid alcoholic beverages Stop use and ask a doctor if sleeplessness persists continuously for more than 2 weeks. Insomnia may be a symptom of a serious underlying medical illness. If pregnant or breast-feeding , ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away at 1-800-222-1222",
+    "do_not_use": "Do not use \u25aa for children under 12 years of age \u25aa with any other product containing diphenhydramine, even one used on skin",
+    "ask_doctor": "Ask a doctor before use if you have \u25aa a breathing problem such as emphysema or chronic bronchitis \u25aa glaucoma \u25aa difficulty in urination due to enlargement of the prostate gland",
+    "ask_doctor_or_pharmacist": "Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers",
+    "when_using": "When using this product \u25aa avoid alcoholic beverages",
+    "stop_use": "Stop use and ask a doctor if sleeplessness persists continuously for more than 2 weeks. Insomnia may be a symptom of a serious underlying medical illness.",
+    "pregnancy_or_breast_feeding": "If pregnant or breast-feeding , ask a health professional before use.",
+    "storage_and_handling": "Other information \u2022 each 30 mL dose cup contains: potassium 5 mg; sodium 10 mg \u2022 store at room temperature"
+  }
+}
