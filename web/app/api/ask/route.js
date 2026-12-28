@@ -1,12 +1,13 @@
 import { NextResponse } from 'next/server'
 
 export const dynamic = 'force-dynamic'
+export const maxDuration = 120
 
 const API_URL = process.env.MEDLEAF_API_URL || 'http://localhost:8000'
 const API_KEY = process.env.MEDLEAF_API_KEY || ''
 const UPSTREAM_PATH = '/ask'
 const MAX_LENGTH = 500
-const TIMEOUT_MS = 60000
+const TIMEOUT_MS = 110000
 
 function fail(status, message, headers) {
   return NextResponse.json({ error: message }, { status, headers })
