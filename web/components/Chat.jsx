@@ -31,22 +31,31 @@ export default function Chat({ chatKey, thread, busy, onAsk, onRetry }) {
   }, [chatKey, thread])
 
   const lastWithDisclaimer = [...thread].reverse().find((item) => item.result?.disclaimer)
+  const disclaimer = <Disclaimer text={lastWithDisclaimer?.result.disclaimer} />
+
+  if (isEmpty) {
+    return (
+      <section className="chat chat--empty" aria-label="Ask about a medicine">
+        <div className="chat__center">
+          <Intro />
+          <Composer onSend={onAsk} busy={busy} large />
+        </div>
+        <div className="chat__footer">{disclaimer}</div>
+      </section>
+    )
+  }
 
   return (
-    <section className={isEmpty ? 'chat chat--empty' : 'chat'} aria-label="Ask about a medicine">
-      {isEmpty ? (
-        <Intro />
-      ) : (
-        <div className="chat__thread" aria-live="polite">
-          {thread.map((item) => (
-            <Exchange key={item.id} item={item} onRetry={onRetry} />
-          ))}
-        </div>
-      )}
+    <section className="chat" aria-label="Ask about a medicine">
+      <div className="chat__thread" aria-live="polite">
+        {thread.map((item) => (
+          <Exchange key={item.id} item={item} onRetry={onRetry} />
+        ))}
+      </div>
 
       <div className="chat__dock">
-        <Composer onSend={onAsk} busy={busy} large={isEmpty} />
-        <Disclaimer text={lastWithDisclaimer?.result.disclaimer} />
+        <Composer onSend={onAsk} busy={busy} />
+        {disclaimer}
       </div>
     </section>
   )
