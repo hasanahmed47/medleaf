@@ -1,0 +1,12 @@
+[
+  {"id": 101, "question": "tamiflu flu ke liye kitne din tak leni hoti hai?", "answerable": true, "medicine": "oseltamivir phosphate", "expected_sections": ["dosage_and_administration"]},
+  {"id": 102, "question": "does tamsulosin make you dizzy when standing up", "answerable": true, "medicine": "tamsulosin hydrochloride", "expected_sections": ["warnings_and_cautions", "warnings", "adverse_reactions"]},
+  {"id": 103, "question": "acyclovir kidney ki problem mein dose kam karni parti hai kya?", "answerable": true, "medicine": "acyclovir", "expected_sections": ["dosage_and_administration", "use_in_specific_populations"]},
+  {"id": 104, "question": "how many days do you take nitrofurantoin for a urinary infection", "answerable": true, "medicine": "nitrofurantoin", "expected_sections": ["dosage_and_administration"]},
+  {"id": 105, "question": "meclizine chhote bachon ko de sakte hain?", "answerable": true, "medicine": "meclizine hydrochloride", "expected_sections": ["pediatric_use", "warnings", "dosage_and_administration"]},
+  {"id": 106, "question": "why shouldn't fluoxetine be taken with an MAOI", "answerable": true, "medicine": "fluoxetine hydrochloride", "expected_sections": ["contraindications", "warnings_and_cautions"]},
+  {"id": 107, "question": "tamsulosin ke saath gym mein heavy weights utha sakta hoon?", "answerable": false, "medicine": "", "expected_sections": []},
+  {"id": 108, "question": "is fluoxetine better than sertraline for anxiety", "answerable": false, "medicine": "", "expected_sections": []},
+  {"id": 109, "question": "meclizine ki kaunsi company sabse achi hai?", "answerable": false, "medicine": "", "expected_sections": []},
+  {"id": 110, "question": "can I drink coffee while taking nitrofurantoin", "answerable": false, "medicine": "", "expected_sections": []}
+]
