@@ -8,6 +8,13 @@ MedLeaf answers questions about medicines **only from official FDA drug labels**
 
 > MedLeaf is an educational project, not medical advice. It is based on US FDA labels, so strengths, doses and brand names in your country may differ. Check your pack or ask a doctor or pharmacist.
 
+![MedLeaf answering a fluoxetine and MAOI question with a cited label section](docs/screenshot-answer.png)
+
+<p>
+  <img src="docs/screenshot-dose.png" alt="A dosing answer with its source" width="49%">
+  <img src="docs/screenshot-emergency.png" alt="The urgent message shown for an overdose question" width="49%">
+</p>
+
 ## What it does
 
 - Answers questions such as "Can I take ibuprofen in the third trimester?" or "brufen khane se pait kharab hota hai kya?" using only the text of the matching label.
@@ -59,6 +66,7 @@ I kept two kinds of test sets and report them separately.
 | Right label ranked first (answerable) | 5 / 6 |
 | Answered or refused correctly, end to end | 9 / 10 |
 
+The one miss was a question the label does not answer ("can I lift heavy weights while taking tamsulosin?"). MedLeaf did not refuse. It quoted the label's dizziness and fainting warnings and added that the label gives no guidance on weight lifting. That is a reasonable answer to read, but strict scoring counts it as a miss. Ten questions is a small sample, so treat these numbers as a sanity check, not a benchmark.
 
 **Development sets (115-medicine library).** I tuned retrieval rules on these, so they are not an unbiased estimate.
 
