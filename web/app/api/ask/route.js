@@ -7,7 +7,9 @@ const API_URL = process.env.MEDLEAF_API_URL || 'http://localhost:8000'
 const API_KEY = process.env.MEDLEAF_API_KEY || ''
 const UPSTREAM_PATH = '/ask'
 const MAX_LENGTH = 500
-const TIMEOUT_MS = 110000
+const WAKE_DEADLINE_MS = 100000
+const RETRY_DELAY_MS = 4000
+const WAKING_STATUSES = new Set([502, 503, 504, 520, 521, 522, 523, 524, 525, 526])
 
 function fail(status, message, headers) {
   return NextResponse.json({ error: message }, { status, headers })
@@ -24,6 +26,42 @@ function upstreamHeaders(request) {
   const ip = clientIp(request)
   if (ip) headers['X-Client-IP'] = ip
   return headers
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms))
+}
+
+function isServerWaking(response) {
+  if (!WAKING_STATUSES.has(response.status)) return false
+  const type = response.headers.get('content-type') || ''
+  return !type.includes('application/json')
+}
+
+async function callUpstream(request, question) {
+  const deadline = Date.now() + WAKE_DEADLINE_MS
+
+  while (true) {
+    const remaining = deadline - Date.now()
+
+    try {
+      const response = await fetch(`${API_URL}${UPSTREAM_PATH}`, {
+        method: 'POST',
+        headers: upstreamHeaders(request),
+        body: JSON.stringify({ question }),
+        signal: AbortSignal.timeout(remaining),
+        cache: 'no-store',
+      })
+
+      if (!isServerWaking(response)) return response
+      await response.arrayBuffer().catch(() => null)
+    } catch {
+      if (Date.now() >= deadline) return null
+    }
+
+    if (deadline - Date.now() <= RETRY_DELAY_MS) return null
+    await sleep(RETRY_DELAY_MS)
+  }
 }
 
 export async function POST(request) {
@@ -43,13 +81,11 @@ export async function POST(request) {
   }
 
   try {
-    const upstream = await fetch(`${API_URL}${UPSTREAM_PATH}`, {
-      method: 'POST',
-      headers: upstreamHeaders(request),
-      body: JSON.stringify({ question }),
-      signal: AbortSignal.timeout(TIMEOUT_MS),
-      cache: 'no-store',
-    })
+    const upstream = await callUpstream(request, question)
+
+    if (!upstream) {
+      return fail(502, 'The server is still waking up. Please try again in a minute.')
+    }
 
     if (upstream.status === 429) {
       const retryAfter = upstream.headers.get('retry-after')
